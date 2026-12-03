@@ -1,4 +1,4 @@
-# Hi, I'm Jose
+# Greetings
 
 I've spent about three years building with AI. I take a real need, turn it
 into a working tool, check that it does what it should, and write it up so
